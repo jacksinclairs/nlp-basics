@@ -1,0 +1,5 @@
+import nltk
+from nltk.stem import WordNetLemmatizer
+nltk.download("wordnet")
+lemmatizer = WordNetLemmatizer()
+print([lemmatizer.lemmatize(w) for w in ["running", "better", "cats"]])
